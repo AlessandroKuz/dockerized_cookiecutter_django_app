@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=dockerized_cookiecutter_django_app
+POSTGRES_USER=uxogAALYnqzUHOLjlZTtlHuLfhofHQvk
+POSTGRES_PASSWORD=Irzw0coFiW3XTSo8a2Ca8GfaoyZTfJY2g7cFDEYtXJhornWHKtThfj77ToOGUAUa
