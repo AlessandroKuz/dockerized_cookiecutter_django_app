@@ -1,21 +1,21 @@
 # Dockerized Cookiecutter Django App
 
-A production-oriented Django project generated with Cookiecutter Django and intentionally shaped as a learning vehicle for modern backend engineering. It is designed to help build practical skill in Dockerized development, AWS-oriented deployment thinking, asynchronous Django, background jobs, email workflows, and monitoring, while still remaining small enough to understand end to end. 
+A production-oriented Django project generated with Cookiecutter Django and intentionally shaped as a learning vehicle for modern backend engineering. It is designed to help build practical skill in Dockerized development, AWS-oriented deployment thinking, asynchronous Django, background jobs, email workflows, and monitoring, while still remaining small enough to understand end to end.
 
 ## Why this project exists
 
-This project was created to learn how a modern Django application is scaffolded, configured, containerized, and prepared for real deployment. The goal is not just to build features, but to understand the surrounding production concerns that make a backend application feel complete: infrastructure, observability, background processing, email delivery, CI, and environment management. 
+This project was created to learn how a modern Django application is scaffolded, configured, containerized, and prepared for real deployment. The goal is not just to build features, but to understand the surrounding production concerns that make a backend application feel complete: infrastructure, observability, background processing, email delivery, CI, and environment management.
 
-The stack choices deliberately favor hands-on learning over the smallest possible setup. AWS was selected as the target cloud provider, GitHub Actions for CI/CD, Sentry for monitoring, Celery for background work, Mailpit for local email testing, Postmark for transactional email, and Django Ninja plus async support to move toward a future FastAPI-style workflow while staying inside Django. 
+The stack choices deliberately favor hands-on learning over the smallest possible setup. AWS was selected as the target cloud provider, GitHub Actions for CI/CD, Sentry for monitoring, Celery for background work, Mailpit for local email testing, Postmark for transactional email, and Django Ninja plus async support to move toward a future FastAPI-style workflow while staying inside Django.
 
 ## Goals
 
-- Learn Cookiecutter Django as a production-oriented project template. 
-- Learn Docker-based local development and deployment structure. 
-- Learn AWS-aligned application design, even if the first deployment evolves incrementally. 
-- Learn monitoring and error reporting with Sentry. 
-- Learn background task architecture with Celery for future AI, RAG, and long-running workflows. 
-- Learn modern Django API development with Django Ninja and async support. 
+- Learn Cookiecutter Django as a production-oriented project template.
+- Learn Docker-based local development and deployment structure.
+- Learn AWS-aligned application design, even if the first deployment evolves incrementally.
+- Learn monitoring and error reporting with Sentry.
+- Learn background task architecture with Celery for future AI, RAG, and long-running workflows.
+- Learn modern Django API development with Django Ninja and async support.
 - Keep the project public, readable, and useful as a portfolio piece.
 
 ## Selected project options
@@ -39,12 +39,12 @@ The stack choices deliberately favor hands-on learning over the smallest possibl
 
 This project is meant to teach more than basic Django views and models. The main architectural ideas are:
 
-- **App container + database + supporting services**: use Docker to make the application reproducible across environments. 
-- **ASGI-first mindset**: run Django in a modern async-capable setup and use Django Ninja for API endpoints. 
-- **Background workers**: offload slow tasks such as email sending, indexing, ingestion, or AI-related jobs to Celery workers instead of blocking requests. 
-- **Email as part of the system**: test locally with Mailpit, then deliver real transactional email with Postmark. 
-- **Monitoring from the beginning**: use Sentry to capture exceptions and performance issues in a production-like way. 
-- **CI as a normal part of development**: keep the project ready for automated checks and future delivery workflows through GitHub Actions. 
+- **App container + database + supporting services**: use Docker to make the application reproducible across environments.
+- **ASGI-first mindset**: run Django in a modern async-capable setup and use Django Ninja for API endpoints.
+- **Background workers**: offload slow tasks such as email sending, indexing, ingestion, or AI-related jobs to Celery workers instead of blocking requests.
+- **Email as part of the system**: test locally with Mailpit, then deliver real transactional email with Postmark.
+- **Monitoring from the beginning**: use Sentry to capture exceptions and performance issues in a production-like way.
+- **CI as a normal part of development**: keep the project ready for automated checks and future delivery workflows through GitHub Actions.
 
 ## Learning focus
 
@@ -59,11 +59,11 @@ This repository is not only about Django features. It is also a structured pract
 - cloud deployment thinking,
 - API design choices.
 
-The long-term direction includes AI engineering use cases, especially workloads where web requests should trigger asynchronous jobs such as document ingestion, chunking, embedding generation, indexing, notifications, and other RAG-related processing. That is one reason Celery, async support, and monitoring were included early. 
+The long-term direction includes AI engineering use cases, especially workloads where web requests should trigger asynchronous jobs such as document ingestion, chunking, embedding generation, indexing, notifications, and other RAG-related processing. That is one reason Celery, async support, and monitoring were included early.
 
 ## Development notes
 
-Because this repository is public, committed local environment files should contain only safe development values. Production secrets such as real API keys, production DSNs, cloud credentials, and database passwords should never be stored in version control and must be injected through deployment environments or secret managers instead. 
+Because this repository is public, committed local environment files should contain only safe development values. Production secrets such as real API keys, production DSNs, cloud credentials, and database passwords should never be stored in version control and must be injected through deployment environments or secret managers instead.
 
 This project intentionally optimizes for clarity over novelty. The aim is to show strong fundamentals, sensible production choices, and a realistic path from local development to deployable infrastructure. That makes it both a learning project and a public demonstration of engineering judgment.
 
